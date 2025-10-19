@@ -26,4 +26,4 @@ Once all broken links are fixed or allowlisted, your workflow should pass.
 
 ## Today (10/19/2025) I enabled Issues for this repository
 
-I'll use issues to track which remote companies I apply with
+I'll use issues to track which remote companies I am interested in

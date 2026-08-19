@@ -27,3 +27,11 @@ Once all broken links are fixed or allowlisted, your workflow should pass.
 ## Today (10/19/2025) I enabled Issues for this repository
 
 I'll use issues to track which remote companies I am interested in
+
+## Today (8/18/2026) I moved the details from an issue
+
+I discovered that I have not done anything with this in about a year!! So, I'm going to copy the primary information, then close that issue as it is way out of date.
+
+> Although at this point, I don't remember which was the last company I applied with.
+> 
+> As a reminder, I am using my OneNote note, "Working my way through the awesome-remote-job". Currently, that is in my "Personal (Web)" OneNote notebook.
